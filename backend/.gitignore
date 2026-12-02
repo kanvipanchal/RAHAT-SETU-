@@ -1,0 +1,47 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# Gradle/Maven
+.gradle/
+build/
+target/
+.gradle*
+.m2/
+*.jar
+*.war
+*.ear
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Coverage reports
+jacoco/
+.coverage/
+
+# Security sensitive files
+*.jks
+*.p12
+*.pem
+secrets.properties
+application-local.properties

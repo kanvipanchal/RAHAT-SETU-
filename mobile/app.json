@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "rahat-setu",
+    "slug": "rahat-setu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rahatsetu",
+    "userInterfaceStyle": "automatic",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rahatsetu.app"
+    },
+    "android": {
+      "package": "com.rahatsetu.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
